@@ -55,7 +55,7 @@ I'm an Informatics undergraduate student at **Universitas Nahdlatul Ulama Al Gha
 
 ## Coding Companion
 
-<div align="center">
+<div align="left">
 
 <a href="https://open.spotify.com/playlist/73GkAU8LMEJYP9Tobez91k?si=d3e389453687421e">
 <img src="https://img.shields.io/badge/Spotify-1DB954?style=flat&logo=spotify&logoColor=white" alt="Spotify Playlist" />
@@ -69,6 +69,6 @@ I'm an Informatics undergraduate student at **Universitas Nahdlatul Ulama Al Gha
 
 *What you see is what you got, What you learn is what you gonna do*
 
-🎶 **Time To Learning - Scared Of Bums**
+**Time To Learning - Scared Of Bums**
 
 </div>
