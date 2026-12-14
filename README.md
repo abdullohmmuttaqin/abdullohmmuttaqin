@@ -65,7 +65,7 @@ I'm an Informatics undergraduate student at **Universitas Nahdlatul Ulama Al Gha
 
 ---
 
-<div align="center">
+<div align="left">
 
 *What you see is what you got, What you learn is what you gonna do*
 
