@@ -57,7 +57,7 @@ I'm an Informatics undergraduate student at **Universitas Nahdlatul Ulama Al Gha
 
 <div align="left">
 
-<a href="https://open.spotify.com/playlist/73GkAU8LMEJYP9Tobez91k?si=d3e389453687421e">
+<a href="https://open.spotify.com/playlist/3PLhEYdH2NiQh0pfg56d1u?si=3fc1a423b4c5484c">
 <img src="https://img.shields.io/badge/Spotify-1DB954?style=flat&logo=spotify&logoColor=white" alt="Spotify Playlist" />
 </a>
 
