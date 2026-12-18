@@ -7,7 +7,7 @@
 <!-- ABOUT ME -->
 ## 👨🏻‍💻 About Me
 
-* 🎓 Undergraduate Informatics student at **Universitas Nahdlatul Ulama Al Ghazali**
+* 🎓 Undergraduate Informatics student at **Nahdlatul Ulama Al Ghazali University**
 * 💻 Aspiring **Junior Software Developer** focused on **Web Application Development**
 * 🌐 Interested in building practical and user-oriented web applications
 * 🛠️ Exploring technologies across **Frontend, Backend, and Database Development**
